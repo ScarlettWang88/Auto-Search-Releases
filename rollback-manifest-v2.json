@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.18",
+      "revision": 1,
+      "notes": "Shows New Outlook emails with matching cards; keeps unsupported files out of Preview and labels inline signature/logo images.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.18/Auto-Search-1.2.18-macOS-arm64.zip",
+          "sha256": "592ae20fa9fe414a827f7ad272bc5415bbe036b6318a45bdeef26168dce16cdd",
+          "size": 86562038,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "8uEsunbCPdJKBW0UTwKsoBfUXU/7WC6plSVEhzAtDIDM+LW0aMr8RLVG/EzQpUd60KC7HpNERwdopu6Y9AwwDA=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.18/Auto-Search-1.2.18-windows-x64.zip",
+          "sha256": "0fc237529863624b75e278308c3ba5e6e9f8cca0387e44ee82b2d986615383fe",
+          "size": 168575557,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "3xk/4qUwpJ/Own9ABY+fUHQ/hqLCP3Ad5ZvuJYiYyOydtka8c/WGCyGX4gOeR0wEn4WnPRn4UEDCz6fC6fRQCg=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.17",
       "revision": 1,
       "notes": "Hides Exchange legacy sender identifiers; improves Preview filenames, email grouping, and tab reordering.",

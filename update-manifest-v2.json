@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.17",
+      "version": "1.2.18",
       "revision": 1,
-      "notes": "Hides Exchange legacy sender identifiers; improves Preview filenames, email grouping, and tab reordering.",
+      "notes": "Shows New Outlook emails with matching cards; keeps unsupported files out of Preview and labels inline signature/logo images.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.17/Auto-Search-1.2.17-macOS-arm64.zip",
-          "sha256": "660f4281d0b0b4287d9f00aca8253c31002ff9decf7d957591a816212a65508a",
-          "size": 86559893,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.18/Auto-Search-1.2.18-macOS-arm64.zip",
+          "sha256": "592ae20fa9fe414a827f7ad272bc5415bbe036b6318a45bdeef26168dce16cdd",
+          "size": 86562038,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "yAOE4FkaMUTZZ8j1gISGYkXDlWrkNg9iiEjghY8nBurgEfjsrbr5irLUV8qfJDEoHaA0YYP8jYZqdGcyiQRDBw=="
+              "signature": "8uEsunbCPdJKBW0UTwKsoBfUXU/7WC6plSVEhzAtDIDM+LW0aMr8RLVG/EzQpUd60KC7HpNERwdopu6Y9AwwDA=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.17/Auto-Search-1.2.17-windows-x64.zip",
-          "sha256": "ceb73488dc7972b7f4161ebe7369777b018530b1fc9bc31816a65e4c2ffdfcc5",
-          "size": 168572271,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.18/Auto-Search-1.2.18-windows-x64.zip",
+          "sha256": "0fc237529863624b75e278308c3ba5e6e9f8cca0387e44ee82b2d986615383fe",
+          "size": 168575557,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "YKjdvjN+lTvlDt/6MV2Lls//EQvW1qwA5P/O0MU2Tn+fmWpbvJhE2qOXxbL0Zil8LDarQlD0EavfRVI9gBW2BA=="
+              "signature": "3xk/4qUwpJ/Own9ABY+fUHQ/hqLCP3Ad5ZvuJYiYyOydtka8c/WGCyGX4gOeR0wEn4WnPRn4UEDCz6fC6fRQCg=="
             }
           ]
         }
