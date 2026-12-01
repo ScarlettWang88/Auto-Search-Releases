@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.24",
+      "version": "1.2.25",
       "revision": 1,
-      "notes": "Preview file tabs now reorder as the pointer crosses tabs, while file status and email-group colours stay attached.",
+      "notes": "Fixes Windows Files drag targets and adds pointer-following Preview tab feedback.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.24/Auto-Search-1.2.24-macOS-arm64.zip",
-          "sha256": "5b9f3a2ae892b2f23d3f7db5d91273855f8aed3055022b6ac75b5bbd0e952996",
-          "size": 86558933,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.25/Auto-Search-1.2.25-macOS-arm64.zip",
+          "sha256": "c3d0b53331fdd6e315610a2ffea95a622813ab4e6d2efccc5924d7a2d8195be6",
+          "size": 86562707,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "9Jnrq4vRzYcp3h8dbRldjug8di65FPDMIx72OB37eyog3ei734/UIvMF0NtwdunypmUrSjCdBlOBkQ7XJtaVDw=="
+              "signature": "o1FyAThkFkzzmABWbTakOefI1f7Rj8paEOvZOd2u4mEVwLDoe9luSkUSa2Y32ceIR5WQ0AWkiXNPAC8OQnEpDA=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.24/Auto-Search-1.2.24-windows-x64.zip",
-          "sha256": "1820f4a5f2714da194bcdafae9c46dc7aeb6b367a1668afc88e1b79bf2ebc735",
-          "size": 168574618,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.25/Auto-Search-1.2.25-windows-x64.zip",
+          "sha256": "00c097786af56438d51f812f9d862069cde072dd75076011351dc2a72ea76d8c",
+          "size": 168575175,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "2ZfLHqrKiRKBhHJcgOfF/7nXku8C1nY+3qH+pp3Fu7LwA8We5jfgmkC2eDYNxsnta7jFbcfLzPsdNnfC0eLgBg=="
+              "signature": "xQjSAiBRdtSIHMVe/674ANTROsmbsQwsoQRDRQ6eBAQ0BY4MmSE8CcyGQ4iWnmPl2lfWr2r8AX1+lt9AHxm/Ag=="
             }
           ]
         }

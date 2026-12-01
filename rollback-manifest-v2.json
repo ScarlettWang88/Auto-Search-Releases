@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.25",
+      "revision": 1,
+      "notes": "Fixes Windows Files drag targets and adds pointer-following Preview tab feedback.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.25/Auto-Search-1.2.25-macOS-arm64.zip",
+          "sha256": "c3d0b53331fdd6e315610a2ffea95a622813ab4e6d2efccc5924d7a2d8195be6",
+          "size": 86562707,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "o1FyAThkFkzzmABWbTakOefI1f7Rj8paEOvZOd2u4mEVwLDoe9luSkUSa2Y32ceIR5WQ0AWkiXNPAC8OQnEpDA=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.25/Auto-Search-1.2.25-windows-x64.zip",
+          "sha256": "00c097786af56438d51f812f9d862069cde072dd75076011351dc2a72ea76d8c",
+          "size": 168575175,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "xQjSAiBRdtSIHMVe/674ANTROsmbsQwsoQRDRQ6eBAQ0BY4MmSE8CcyGQ4iWnmPl2lfWr2r8AX1+lt9AHxm/Ag=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.24",
       "revision": 1,
       "notes": "Preview file tabs now reorder as the pointer crosses tabs, while file status and email-group colours stay attached.",
