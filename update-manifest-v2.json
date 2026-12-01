@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.22",
+      "version": "1.2.23",
       "revision": 1,
-      "notes": "Restores the Windows Shell View drop area for files and New Outlook emails.",
+      "notes": "Combines Windows file drops and the visible queue in one Files list, and fixes Preview tab reordering.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.22/Auto-Search-1.2.22-macOS-arm64.zip",
-          "sha256": "db6ccaf0126ddf591a4cc6332c80e14e41da7b70221e1a9df56ece832ed648e2",
-          "size": 86562184,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-macOS-arm64.zip",
+          "sha256": "f2885f707c1af0a248eb79b0abb490d795f3bc6cdcce49cb76c447f90f062514",
+          "size": 86560742,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "yq9wEfXEGh8nctj3zyYqb85uFP2Xrbd3uUnyjI7jan6O8gm4ujbLrCxAysDIKOvfE327ITg5OQ9PsiJyJjzACw=="
+              "signature": "s2Ol9d4plrn2r/iwrCI3ObIN2+UIydtGSlKDK1ZRcfEvnFA6CC+WGBLJ3C9JHV/kKqrcYK36Xuc5ZQ4OEbnICw=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.22/Auto-Search-1.2.22-windows-x64.zip",
-          "sha256": "9d788dbb431a26072bf5bb34dff1135799331e12c96e0e43eb0caae7fa2ac977",
-          "size": 168577993,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-windows-x64.zip",
+          "sha256": "c3883697db8191f0eb1306c523065dbdfac30f637dbf714b91b5e2fd600143fd",
+          "size": 168573626,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "jL9enoZOdbC9kMP37xfBcUArBtNElAW6FKos6JnRxhp1eo0adQctPogl+NztfCfGZ3Dq7rr+FWPDr+TA3JkJDQ=="
+              "signature": "VV2gftN8NA8j6XxWsuNWu1GjyxXzvDyd3tDHtPTvYBVH5gB9jJrrvOzPoNDSfMArc3Hu4sHL90HbWYG3+Kp2BQ=="
             }
           ]
         }

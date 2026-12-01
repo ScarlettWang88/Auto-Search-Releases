@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.23",
+      "revision": 1,
+      "notes": "Combines Windows file drops and the visible queue in one Files list, and fixes Preview tab reordering.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-macOS-arm64.zip",
+          "sha256": "f2885f707c1af0a248eb79b0abb490d795f3bc6cdcce49cb76c447f90f062514",
+          "size": 86560742,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "s2Ol9d4plrn2r/iwrCI3ObIN2+UIydtGSlKDK1ZRcfEvnFA6CC+WGBLJ3C9JHV/kKqrcYK36Xuc5ZQ4OEbnICw=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-windows-x64.zip",
+          "sha256": "c3883697db8191f0eb1306c523065dbdfac30f637dbf714b91b5e2fd600143fd",
+          "size": 168573626,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "VV2gftN8NA8j6XxWsuNWu1GjyxXzvDyd3tDHtPTvYBVH5gB9jJrrvOzPoNDSfMArc3Hu4sHL90HbWYG3+Kp2BQ=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.22",
       "revision": 1,
       "notes": "Restores the Windows Shell View drop area for files and New Outlook emails.",
