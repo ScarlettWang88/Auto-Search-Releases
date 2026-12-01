@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.19",
+      "version": "1.2.20",
       "revision": 1,
-      "notes": "Improves New Outlook email importing, grouping, and per-email removal.",
+      "notes": "Unifies file and email drops in Files and restores Outlook-style email cards.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.19/Auto-Search-1.2.19-macOS-arm64.zip",
-          "sha256": "30dea6fa55bb36fde0adfa68c3a53608b42161ff3cb8b718f5f1f1a8cf913d88",
-          "size": 86560968,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.20/Auto-Search-1.2.20-macOS-arm64.zip",
+          "sha256": "f341485334ebe303d1be2a0ef4001008e69a2d3e55969813744a0556d2aa5993",
+          "size": 86557178,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "VgnTmO4WrZllBjanOMmz+OgUNEXil4tJeDoAwq9EsYeLNrAEcuBerm2vfomnY8bmTiZM0u/GGzm7Qxhl/VshAg=="
+              "signature": "qwI1lwMXgj+BQO7Wzkb5drDJU2RQlSVyl7SiTBlSCnxnreAqoq0+gySO93cj/nSOb22py7QvEearg1VifQJuCw=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.19/Auto-Search-1.2.19-windows-x64.zip",
-          "sha256": "bc9be85012c6071363e3e23021527cdd3d6cd7462e30989ae692d6373c320f5b",
-          "size": 168512457,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.20/Auto-Search-1.2.20-windows-x64.zip",
+          "sha256": "4f837d63fa43386a19b0cb1f6b288eb724b6c2f2148746444af2d7f7c9351377",
+          "size": 168509091,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "eUAiGKkiXLwpOjJJqEGzg+AXLTzHyTWdyxQh5zhTdRNNWPkRWuBRVfaowQqeiE7L26/xnoKEYN0zdngnOQBVBA=="
+              "signature": "U4lSLsL60KjPEMqqhHfNskpZVoGt02mORZV1GzltuTanzvwWm8hEDq/ormIamL+PGgM6ue0JkLdazsmjwouaBw=="
             }
           ]
         }
