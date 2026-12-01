@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.23",
+      "version": "1.2.24",
       "revision": 1,
-      "notes": "Combines Windows file drops and the visible queue in one Files list, and fixes Preview tab reordering.",
+      "notes": "Preview file tabs now reorder as the pointer crosses tabs, while file status and email-group colours stay attached.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-macOS-arm64.zip",
-          "sha256": "f2885f707c1af0a248eb79b0abb490d795f3bc6cdcce49cb76c447f90f062514",
-          "size": 86560742,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.24/Auto-Search-1.2.24-macOS-arm64.zip",
+          "sha256": "5b9f3a2ae892b2f23d3f7db5d91273855f8aed3055022b6ac75b5bbd0e952996",
+          "size": 86558933,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "s2Ol9d4plrn2r/iwrCI3ObIN2+UIydtGSlKDK1ZRcfEvnFA6CC+WGBLJ3C9JHV/kKqrcYK36Xuc5ZQ4OEbnICw=="
+              "signature": "9Jnrq4vRzYcp3h8dbRldjug8di65FPDMIx72OB37eyog3ei734/UIvMF0NtwdunypmUrSjCdBlOBkQ7XJtaVDw=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.23/Auto-Search-1.2.23-windows-x64.zip",
-          "sha256": "c3883697db8191f0eb1306c523065dbdfac30f637dbf714b91b5e2fd600143fd",
-          "size": 168573626,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.24/Auto-Search-1.2.24-windows-x64.zip",
+          "sha256": "1820f4a5f2714da194bcdafae9c46dc7aeb6b367a1668afc88e1b79bf2ebc735",
+          "size": 168574618,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "VV2gftN8NA8j6XxWsuNWu1GjyxXzvDyd3tDHtPTvYBVH5gB9jJrrvOzPoNDSfMArc3Hu4sHL90HbWYG3+Kp2BQ=="
+              "signature": "2ZfLHqrKiRKBhHJcgOfF/7nXku8C1nY+3qH+pp3Fu7LwA8We5jfgmkC2eDYNxsnta7jFbcfLzPsdNnfC0eLgBg=="
             }
           ]
         }
