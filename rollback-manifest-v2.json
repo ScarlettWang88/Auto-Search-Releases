@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.22",
+      "revision": 1,
+      "notes": "Restores the Windows Shell View drop area for files and New Outlook emails.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.22/Auto-Search-1.2.22-macOS-arm64.zip",
+          "sha256": "db6ccaf0126ddf591a4cc6332c80e14e41da7b70221e1a9df56ece832ed648e2",
+          "size": 86562184,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "yq9wEfXEGh8nctj3zyYqb85uFP2Xrbd3uUnyjI7jan6O8gm4ujbLrCxAysDIKOvfE327ITg5OQ9PsiJyJjzACw=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.22/Auto-Search-1.2.22-windows-x64.zip",
+          "sha256": "9d788dbb431a26072bf5bb34dff1135799331e12c96e0e43eb0caae7fa2ac977",
+          "size": 168577993,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "jL9enoZOdbC9kMP37xfBcUArBtNElAW6FKos6JnRxhp1eo0adQctPogl+NztfCfGZ3Dq7rr+FWPDr+TA3JkJDQ=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.21",
       "revision": 1,
       "notes": "Fixes Windows Files-list drag-and-drop rejection and re-registers the native target after window-handle changes.",
