@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.21",
+      "revision": 1,
+      "notes": "Fixes Windows Files-list drag-and-drop rejection and re-registers the native target after window-handle changes.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.21/Auto-Search-1.2.21-macOS-arm64.zip",
+          "sha256": "dbec88706266dac12815da08806ae5e7c972ac5d4212c8461833d92cab4ce26b",
+          "size": 86559246,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "ZWABS178rF2z+gYF72R9HEF7bYAwSLrZyf1n9/YZC4fRfBcyMq4uRaKA6HFy6TXaJ7CbOu9J2tRG8h68wrqjDA=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.21/Auto-Search-1.2.21-windows-x64.zip",
+          "sha256": "35712754b734e2d9e39cc051ebf0d781267f405bab4aabf01b2f4941eb0cf58f",
+          "size": 168510694,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "RTlvl02cuF43/8i8GZsBK16D/lov+ny8pYD8l256orTKpDws7/VQ3gad/OtrxZ7tH9bAN842gmzgnZqtuMbaAw=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.20",
       "revision": 1,
       "notes": "Unifies file and email drops in Files and restores Outlook-style email cards.",
