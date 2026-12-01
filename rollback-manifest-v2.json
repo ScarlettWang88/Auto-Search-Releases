@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.19",
+      "revision": 1,
+      "notes": "Improves New Outlook email importing, grouping, and per-email removal.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.19/Auto-Search-1.2.19-macOS-arm64.zip",
+          "sha256": "30dea6fa55bb36fde0adfa68c3a53608b42161ff3cb8b718f5f1f1a8cf913d88",
+          "size": 86560968,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "VgnTmO4WrZllBjanOMmz+OgUNEXil4tJeDoAwq9EsYeLNrAEcuBerm2vfomnY8bmTiZM0u/GGzm7Qxhl/VshAg=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.19/Auto-Search-1.2.19-windows-x64.zip",
+          "sha256": "bc9be85012c6071363e3e23021527cdd3d6cd7462e30989ae692d6373c320f5b",
+          "size": 168512457,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "eUAiGKkiXLwpOjJJqEGzg+AXLTzHyTWdyxQh5zhTdRNNWPkRWuBRVfaowQqeiE7L26/xnoKEYN0zdngnOQBVBA=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.18",
       "revision": 1,
       "notes": "Shows New Outlook emails with matching cards; keeps unsupported files out of Preview and labels inline signature/logo images.",
