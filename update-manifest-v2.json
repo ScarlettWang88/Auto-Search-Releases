@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.28",
+      "version": "1.2.29",
       "revision": 1,
-      "notes": "Fixes Outlook emails dragged into Files appearing to do nothing on Windows.",
+      "notes": "Lets New Outlook emails be dragged directly into the Files list on Windows.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.28/Auto-Search-1.2.28-macOS-arm64.zip",
-          "sha256": "faf59d878400040bc7cbfd4027ce65105901a52205a3824c8cb9665d68ad1523",
-          "size": 86572629,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.29/Auto-Search-1.2.29-macOS-arm64.zip",
+          "sha256": "018a1e4ba8dd501040c55be381999f9b08ddc761a850d3a17331546c1daf04f0",
+          "size": 86580631,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "My1VMklpF2ICDOH6GZEHL/ZOPj3p0qp0+MpZOcwCvI8dQNWX41U38CRhoCXF1bq5is9FJ3XvAvoOG1ubdStfBQ=="
+              "signature": "QZpBo0FSS4QgJAyDkd3sDTgred7K8HvNoJnU3d7d+9qleiITooDedLDPM5ZhiYne14YWIRy2tf+yCi83bwmqBA=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.28/Auto-Search-1.2.28-windows-x64.zip",
-          "sha256": "2c4738a2d74ea4c8066363d3e58c751b6f672cd1781880c2061eb725366270f4",
-          "size": 168584856,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.29/Auto-Search-1.2.29-windows-x64.zip",
+          "sha256": "5bc6bf6809d17e98720fc2994c2f4a86acb4ae767e0a8e1575ee792ed9fcb887",
+          "size": 168593827,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "AAc2F6/cpGwdfBy8YeeggKZdEtl9M9RwGP3TSA0ZSQ33QZIWRrCumW60YjLw7bTVPlE6xe6Szh729KYQYfV+BA=="
+              "signature": "KHadNhEjxR9zGcKdmPEBUDrfwOOPcipZlJKl9ymPpUhbIUZKIBv6v8cg/NWM4gITgbcRShvi54Qdcb/oXl6SDw=="
             }
           ]
         }

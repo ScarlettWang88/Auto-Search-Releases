@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.29",
+      "revision": 1,
+      "notes": "Lets New Outlook emails be dragged directly into the Files list on Windows.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.29/Auto-Search-1.2.29-macOS-arm64.zip",
+          "sha256": "018a1e4ba8dd501040c55be381999f9b08ddc761a850d3a17331546c1daf04f0",
+          "size": 86580631,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "QZpBo0FSS4QgJAyDkd3sDTgred7K8HvNoJnU3d7d+9qleiITooDedLDPM5ZhiYne14YWIRy2tf+yCi83bwmqBA=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.29/Auto-Search-1.2.29-windows-x64.zip",
+          "sha256": "5bc6bf6809d17e98720fc2994c2f4a86acb4ae767e0a8e1575ee792ed9fcb887",
+          "size": 168593827,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "KHadNhEjxR9zGcKdmPEBUDrfwOOPcipZlJKl9ymPpUhbIUZKIBv6v8cg/NWM4gITgbcRShvi54Qdcb/oXl6SDw=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.28",
       "revision": 1,
       "notes": "Fixes Outlook emails dragged into Files appearing to do nothing on Windows.",
