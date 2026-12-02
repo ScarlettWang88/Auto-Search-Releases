@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.27",
+      "version": "1.2.28",
       "revision": 1,
-      "notes": "Fix zero-byte Outlook email drops; wait for message payload to finish before scanning.",
+      "notes": "Fixes Outlook emails dragged into Files appearing to do nothing on Windows.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.27/Auto-Search-1.2.27-macOS-arm64.zip",
-          "sha256": "a60a85c0a31bd065225e8fcbde801560fc2e0c9216bd2722b9ba3f251cb2242c",
-          "size": 86568493,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.28/Auto-Search-1.2.28-macOS-arm64.zip",
+          "sha256": "faf59d878400040bc7cbfd4027ce65105901a52205a3824c8cb9665d68ad1523",
+          "size": 86572629,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "ScqysZYFWFH2vP082lJBWbpzlLn/peCBviV5pdweDdqQENDSPPB4jfapXWNafeQeKrCiN2PLesIttACc8eqYCQ=="
+              "signature": "My1VMklpF2ICDOH6GZEHL/ZOPj3p0qp0+MpZOcwCvI8dQNWX41U38CRhoCXF1bq5is9FJ3XvAvoOG1ubdStfBQ=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.27/Auto-Search-1.2.27-windows-x64.zip",
-          "sha256": "4e305c938052918df9ec51129c6a640d6e6d3383c3be7fbcfd32a018868ccca2",
-          "size": 168579908,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.28/Auto-Search-1.2.28-windows-x64.zip",
+          "sha256": "2c4738a2d74ea4c8066363d3e58c751b6f672cd1781880c2061eb725366270f4",
+          "size": 168584856,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "dr0p5nkPAio72ViUlYy4KZ1IEn2kaZR5eb+GmVwS2QFoXWWBuScvkgOtUFkPhswvx0F8FTnfwuWSGnX/MDaHCw=="
+              "signature": "AAc2F6/cpGwdfBy8YeeggKZdEtl9M9RwGP3TSA0ZSQ33QZIWRrCumW60YjLw7bTVPlE6xe6Szh729KYQYfV+BA=="
             }
           ]
         }
