@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.30",
+      "version": "1.2.31",
       "revision": 1,
-      "notes": "Fixes New Outlook emails dragged onto the Windows Files list, including on scaled displays.",
+      "notes": "Restores the Files drop highlight and adds detailed local drop diagnostics.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.30/Auto-Search-1.2.30-macOS-arm64.zip",
-          "sha256": "20d9b91fc39bc028468e59aa3d46d1ab063c06e4cf5fe889c9f1156ba413a42b",
-          "size": 86738696,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.31/Auto-Search-1.2.31-macOS-arm64.zip",
+          "sha256": "0f889d7857cff7d95f21af591b483c796196b99c744d99e584561f277b679ec3",
+          "size": 86575880,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "JZMIMktGhiKz6EtuX4RepL0cyW8f4KupVRDBRD27FZ8FBEh4Wr+yyHdYuvY/T9GJoJK7+DVnSJygEzIvMZuJAQ=="
+              "signature": "0dc8cpOq4mU8jnGuzON5Md4t3135UX97qOCbfmfLOOLM17QKEeS0ejrduRVqORCzDbgdzq84fYvL0YCOM/vICQ=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.30/Auto-Search-1.2.30-windows-x64.zip",
-          "sha256": "8e379c22f9eed05bf4000b79ebf857983c3236a69ccd6e61c7da240948a4cf7c",
-          "size": 168595678,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.31/Auto-Search-1.2.31-windows-x64.zip",
+          "sha256": "7f09edae1ac5cbb30f285c1eb49b12281694da65e2a503f0d2be47f376073b91",
+          "size": 168587663,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "d5FX3AGhzvGJ7I0ljGnsd5EXU4keK0DSDpHALA5qQgUOP8BSQezLzwe0Mf7CEeOXumYrr4ZctgppD5wcelAQAQ=="
+              "signature": "8jPUeUASdURu0MUgb5zrQC0tWO1OGjSNMtuPg1JYLuchOJ0QaYxSYC+jcSkCPBQgj9gAaFfHYnHBdwHuTwl0AQ=="
             }
           ]
         }
