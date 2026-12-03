@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.2.33",
+      "revision": 1,
+      "notes": "Files receives Outlook emails at window level; scans no longer open a terminal window.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.33/Auto-Search-1.2.33-macOS-arm64.zip",
+          "sha256": "10512516b9e984262d86298b6e54d3cbeb022224bb7416920164398d3edae4a7",
+          "size": 86579133,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "lREoiWVcSIwvdQnZ4bdiA8dLxGeha5GSI+Xqg4OVzhHLEnJezW4gH+8JVbKuk4wjGyZ7BUnSAyZpF1x4EjcpCw=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.33/Auto-Search-1.2.33-windows-x64.zip",
+          "sha256": "22798f3231598bc2eb97b6c6890ac646a29ef9750853264f376e4ff734ef31a5",
+          "size": 168592354,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "eGLaYz7p+6EMUXwfljwq/pKFtw8y+jYT1gaO6Wn2WqXwKdgbyhq/C3PpoRKf+Ujq4xfBcfNbLtDofOeTMI7xCA=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.32",
       "revision": 1,
       "notes": "Fixes Outlook emails dragged directly onto the Windows Files list.",
