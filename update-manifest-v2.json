@@ -2,31 +2,31 @@
   "schema": 2,
   "channels": {
     "stable": {
-      "version": "1.2.33",
+      "version": "1.2.34",
       "revision": 1,
-      "notes": "Files receives Outlook emails at window level; scans no longer open a terminal window.",
+      "notes": "Email attachment groups collapse independently; Preview tabs show file names only.",
       "packages": {
         "macos-arm64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.33/Auto-Search-1.2.33-macOS-arm64.zip",
-          "sha256": "10512516b9e984262d86298b6e54d3cbeb022224bb7416920164398d3edae4a7",
-          "size": 86579133,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.34/Auto-Search-1.2.34-macOS-arm64.zip",
+          "sha256": "1bafc0b05fbad766748ab8e4799ce8cc6c1d1e0357e950371f14d04b182154d4",
+          "size": 86579167,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "lREoiWVcSIwvdQnZ4bdiA8dLxGeha5GSI+Xqg4OVzhHLEnJezW4gH+8JVbKuk4wjGyZ7BUnSAyZpF1x4EjcpCw=="
+              "signature": "SYzsH66k1sqqwBcYAEQ/2eUMAts4vnylAHJnji0TylwaULA3q2p7vyDjS0BuS+v5oZpoRl6lEl7wp4UCFlptAA=="
             }
           ]
         },
         "windows-x64": {
-          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.33/Auto-Search-1.2.33-windows-x64.zip",
-          "sha256": "22798f3231598bc2eb97b6c6890ac646a29ef9750853264f376e4ff734ef31a5",
-          "size": 168592354,
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.2.34/Auto-Search-1.2.34-windows-x64.zip",
+          "sha256": "816e750d5a09bc8f2d1bb292679035eaed7673ded9d076f6489e2635845138d0",
+          "size": 168591427,
           "signatures": [
             {
               "key_id": "current-2026-10",
               "algorithm": "Ed25519",
-              "signature": "eGLaYz7p+6EMUXwfljwq/pKFtw8y+jYT1gaO6Wn2WqXwKdgbyhq/C3PpoRKf+Ujq4xfBcfNbLtDofOeTMI7xCA=="
+              "signature": "qzQudns4jQECkDZlSP6BCUWAEAK80KrBzAJjbToh43IZKGjE5VLuo/A8uG4tw+jGSynWXyU+qWSLdSBXnKbBDw=="
             }
           ]
         }
