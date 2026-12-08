@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.3.0",
+      "revision": 1,
+      "notes": "Microsoft Store users can check and request app updates from Auto-Search.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.3.0/Auto-Search-1.3.0-macOS-arm64.zip",
+          "sha256": "a4e01c5e28ca40b674d696a01f867b5648c477aa2288551b06984852ab03a8a5",
+          "size": 86742492,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "ANBVqgPv6kRbH8lB3kCGkVEWJFYEyxT9vEgQqHX/NarcxCrnxC/bclEwy9OaA3CAq4mc0R1iR/AnwyAG6bB5Cg=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.3.0/Auto-Search-1.3.0-windows-x64.zip",
+          "sha256": "32b23e1cceba591ab407e35b3fd3a1f4f4dd299065b917a78a46247c5d081032",
+          "size": 168892423,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "tRVk7loSkVY7vVIBYxwJG8NZokq5C50me3KLt2LL/9pBYlZcISwL2UsyNMe5P9dLUzX45n1U17DUftYS8bqfDA=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.2.34",
       "revision": 1,
       "notes": "Email attachment groups collapse independently; Preview tabs show file names only.",
