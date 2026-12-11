@@ -2,6 +2,38 @@
   "schema": 2,
   "releases": [
     {
+      "version": "1.3.1",
+      "revision": 1,
+      "notes": "Email signature and logo images are identified reliably and open in Preview only on double-click.",
+      "packages": {
+        "macos-arm64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.3.1/Auto-Search-1.3.1-macOS-arm64.zip",
+          "sha256": "27bedcd6d15323ba6ee6577097065ee92a37d894de269ff40e5e9df1003d2442",
+          "size": 86746556,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "LZHRBrxwFLQ3ROEqtvEX/BCv2+diqtxAHuO6DJKapVwUXGltqZ7MzMf0wz0N0I3ePdfcRRQ6tEeRmhr1GkpWCg=="
+            }
+          ]
+        },
+        "windows-x64": {
+          "url": "https://github.com/ScarlettWang88/Auto-Search-Releases/releases/download/v1.3.1/Auto-Search-1.3.1-windows-x64.zip",
+          "sha256": "4173647bccde92a2380f64db37d59ee26145375d365e75bc020b6bb2becc11c1",
+          "size": 168895952,
+          "signatures": [
+            {
+              "key_id": "current-2026-10",
+              "algorithm": "Ed25519",
+              "signature": "15H8Om9AF1nNuK/oAOzvz9X+dnwCqtn/+YbEG+x23Pd4Ox1Dz80RFJoGKlukze9q6sS//dyLrVSNVk5w65brCQ=="
+            }
+          ]
+        }
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.3.0",
       "revision": 1,
       "notes": "Microsoft Store users can check and request app updates from Auto-Search.",
